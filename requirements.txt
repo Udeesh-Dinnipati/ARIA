@@ -1,0 +1,13 @@
+# 3.12+ required on Python 3.13/3.14 (stdlib aifc removed; pulls standard-aifc/audioop-lts)
+SpeechRecognition>=3.12.0
+# Microphone: PyAudio works from wheels on Python 3.13 and below.
+# Python 3.14 on Windows has no PyAudio wheel on PyPI (needs MSVC if you insist on PyAudio).
+# sounddevice bundles PortAudio and provides wheels for cp314.
+numpy>=2.0.0
+sounddevice>=0.4.6
+pyttsx3==2.90
+pyautogui==0.9.53
+psutil==5.9.5
+python-dotenv==0.20.0
+
+
